@@ -26,6 +26,11 @@ export function createMetadata({
   return {
     title: fullTitle,
     description,
+    icons: {
+      icon: [{ url: "/icons/codethadam-icon.svg", type: "image/svg+xml" }],
+      shortcut: "/icons/codethadam-icon.svg",
+      apple: "/icons/codethadam-icon.svg",
+    },
     alternates: {
       canonical,
     },
