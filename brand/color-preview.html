@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeThadam — Brand Color &amp; Design System Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./design-tokens.css" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--color-background);
+        color: var(--color-text-primary);
+        font-family: var(--font-sans);
+        line-height: 1.6;
+        padding: 3rem 1.5rem;
+      }
+      .container {
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      header {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-xl);
+        padding: 2rem;
+        margin-bottom: 2.5rem;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+      }
+      .logo-wrap img {
+        height: 36px;
+        width: auto;
+        display: block;
+      }
+      .badge {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        background: var(--color-primary-soft);
+        color: var(--color-primary-hover);
+        border: 1px solid var(--color-primary-border);
+        padding: 0.35rem 0.75rem;
+        border-radius: var(--radius-full);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-display);
+        letter-spacing: -0.025em;
+      }
+      h2 {
+        font-size: 1.375rem;
+        margin-bottom: 1rem;
+        margin-top: 2.5rem;
+      }
+      .swatches {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+        gap: 1rem;
+      }
+      .swatch {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+      }
+      .swatch-color {
+        height: 84px;
+        border-bottom: 1px solid var(--color-border);
+      }
+      .swatch-info {
+        padding: 0.85rem 1rem;
+      }
+      .swatch-name {
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .swatch-hex {
+        font-family: var(--font-mono);
+        font-size: 0.8rem;
+        color: var(--color-text-secondary);
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1.5rem;
+      }
+      .panel {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: 1.75rem;
+      }
+      .panel-dark {
+        background: var(--color-surface-dark);
+        color: var(--color-text-on-dark);
+        border: 1px solid var(--color-border-dark);
+        border-radius: var(--radius-lg);
+        padding: 1.75rem;
+      }
+      .btn-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        margin-top: 1rem;
+      }
+      .btn {
+        font-family: var(--font-sans);
+        font-weight: 600;
+        font-size: 0.9375rem;
+        padding: 0.7rem 1.35rem;
+        border-radius: var(--radius-md);
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .btn-primary {
+        background: var(--color-primary);
+        color: #fff;
+      }
+      .btn-primary:hover {
+        background: var(--color-primary-hover);
+      }
+      .btn-secondary {
+        background: var(--color-secondary);
+        color: #fff;
+      }
+      .btn-secondary:hover {
+        background: var(--color-secondary-hover);
+      }
+      .btn-outline {
+        background: transparent;
+        border-color: var(--color-border-strong);
+        color: var(--color-text-primary);
+      }
+      .btn-outline:hover {
+        border-color: var(--color-secondary);
+      }
+      .btn-ghost-dark {
+        background: transparent;
+        border-color: var(--color-border-dark);
+        color: #fff;
+      }
+      .gradient-box {
+        height: 90px;
+        border-radius: var(--radius-md);
+        display: flex;
+        align-items: flex-end;
+        padding: 0.75rem 1rem;
+        font-family: var(--font-mono);
+        font-size: 0.8rem;
+        color: #fff;
+      }
+      .mono-label {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--color-primary-hover);
+        margin-bottom: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="logo-wrap">
+          <img src="/public/logos/codethadam-logo_svg.svg" alt="CodeThadam Logo" />
+        </div>
+        <span class="badge">Brand System v1.0 &bull; Light-First Theme</span>
+      </header>
+
+      <h2>1. Brand &amp; Surface Palette</h2>
+      <div class="swatches">
+        <div class="swatch">
+          <div class="swatch-color" style="background: #c1592e"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Primary (Terracotta)</div>
+            <div class="swatch-hex">#C1592E</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #a64821"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Primary Hover / Link</div>
+            <div class="swatch-hex">#A64821</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #1e2128"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Secondary (Obsidian)</div>
+            <div class="swatch-hex">#1E2128</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #e07a4f"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Accent (Dark Surface)</div>
+            <div class="swatch-hex">#E07A4F</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #faf9f7"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Background Canvas</div>
+            <div class="swatch-hex">#FAF9F7</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #ffffff"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Surface Card</div>
+            <div class="swatch-hex">#FFFFFF</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #f3f1ed"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Surface Muted</div>
+            <div class="swatch-hex">#F3F1ED</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #525866"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Text Secondary</div>
+            <div class="swatch-hex">#525866</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #e4e2dc"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Border</div>
+            <div class="swatch-hex">#E4E2DC</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #15803d"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Success</div>
+            <div class="swatch-hex">#15803D</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #b45309"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Warning</div>
+            <div class="swatch-hex">#B45309</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="swatch-color" style="background: #b91c1c"></div>
+          <div class="swatch-info">
+            <div class="swatch-name">Error</div>
+            <div class="swatch-hex">#B91C1C</div>
+          </div>
+        </div>
+      </div>
+
+      <h2>2. Typography &amp; Interactive Buttons</h2>
+      <div class="panel">
+        <div class="mono-label">01 / Engineering Positioning</div>
+        <h1 style="font-size: 2.25rem; margin-bottom: 0.75rem">
+          Turning Ideas Into Digital Experiences.
+        </h1>
+        <p style="color: var(--color-text-secondary); max-width: 65ch">
+          CodeThadam builds thoughtful digital products, scalable applications,
+          and custom software solutions that help businesses move forward.
+        </p>
+        <div class="btn-row">
+          <button class="btn btn-primary">Start a Project</button>
+          <button class="btn btn-secondary">Explore Our Work</button>
+          <button class="btn btn-outline">View Services</button>
+        </div>
+      </div>
+
+      <h2>3. Light vs. Dark Surface Comparison</h2>
+      <div class="grid-2">
+        <div class="panel">
+          <div class="mono-label">Light Surface Card (#FFFFFF)</div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem">
+            Custom Software Development
+          </h3>
+          <p
+            style="
+              color: var(--color-text-secondary);
+              font-size: 0.95rem;
+              margin-bottom: 1rem;
+            "
+          >
+            Tailored architecture built for operational clarity,
+            maintainability, and long-term business growth.
+          </p>
+          <a
+            href="#"
+            style="
+              color: var(--color-primary-hover);
+              font-weight: 600;
+              font-size: 0.9rem;
+              text-decoration: none;
+            "
+            >Explore capability &rarr;</a
+          >
+        </div>
+        <div class="panel-dark">
+          <div class="mono-label" style="color: var(--color-accent)">
+            Dark Engineering Band (#1E2128)
+          </div>
+          <h3 style="font-size: 1.25rem; margin-bottom: 0.5rem; color: #ffffff">
+            Architecture-First Delivery
+          </h3>
+          <p
+            style="
+              color: var(--color-text-on-dark-muted);
+              font-size: 0.95rem;
+              margin-bottom: 1rem;
+            "
+          >
+            Clean codebases, predictable milestones, and transparent
+            communication from discovery to production.
+          </p>
+          <button class="btn btn-ghost-dark">Discuss Your System</button>
+        </div>
+      </div>
+
+      <h2>4. Subtle Brand Gradients</h2>
+      <div class="grid-2">
+        <div class="gradient-box" style="background: var(--gradient-brand)">
+          --gradient-brand (#C1592E &rarr; #A64821)
+        </div>
+        <div class="gradient-box" style="background: var(--gradient-dark)">
+          --gradient-dark (#1E2128 &rarr; #16181E)
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
