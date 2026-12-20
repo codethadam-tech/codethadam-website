@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { AlertCircle, CheckCircle2, Mail, Send } from "lucide-react";
+import { trackEvent } from "@/lib/analytics";
 
 const projectTypes = [
   "Web Application Development",
@@ -29,6 +30,7 @@ export default function ContactForm({ contactEmail }) {
     projectType: "",
     description: "",
     budget: "",
+    website: "",
   });
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState({ state: "idle", message: "", unconfigured: false });
@@ -66,6 +68,9 @@ export default function ContactForm({ contactEmail }) {
       const data = await res.json();
 
       if (res.ok && data.ok) {
+        trackEvent("generate_lead", {
+          project_type: form.projectType,
+        });
         setStatus({ state: "success", message: data.message, unconfigured: false });
         setForm({
           name: "",
@@ -74,6 +79,7 @@ export default function ContactForm({ contactEmail }) {
           projectType: "",
           description: "",
           budget: "",
+          website: "",
         });
         return;
       }
@@ -115,6 +121,20 @@ export default function ContactForm({ contactEmail }) {
       <p className="mt-2 text-sm text-[#525866]">
         Fields marked with <span className="text-[#B91C1C]">*</span> are required.
       </p>
+
+      {/* Honeypot field for basic spam prevention */}
+      <div className="hidden" aria-hidden="true">
+        <label htmlFor="website">Website</label>
+        <input
+          id="website"
+          name="website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          value={form.website}
+          onChange={(e) => setForm({ ...form, website: e.target.value })}
+        />
+      </div>
 
       <div className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>

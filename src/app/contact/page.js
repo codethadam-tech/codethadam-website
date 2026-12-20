@@ -60,36 +60,42 @@ export default function ContactPage() {
                   Connect
                 </h2>
                 <ul className="mt-4 space-y-3 text-sm font-medium text-[#1E2128]">
-                  <li>
-                    <a
-                      href={siteConfig.social.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-[#A64821]"
-                    >
-                      GitHub &rarr;
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={siteConfig.social.linkedin}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-[#A64821]"
-                    >
-                      LinkedIn &rarr;
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href={siteConfig.social.x}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="hover:text-[#A64821]"
-                    >
-                      X (Twitter) &rarr;
-                    </a>
-                  </li>
+                  {siteConfig.social.github && (
+                    <li>
+                      <a
+                        href={siteConfig.social.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-[#A64821]"
+                      >
+                        GitHub &rarr;
+                      </a>
+                    </li>
+                  )}
+                  {siteConfig.social.linkedin && (
+                    <li>
+                      <a
+                        href={siteConfig.social.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-[#A64821]"
+                      >
+                        LinkedIn &rarr;
+                      </a>
+                    </li>
+                  )}
+                  {siteConfig.social.x && (
+                    <li>
+                      <a
+                        href={siteConfig.social.x}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-[#A64821]"
+                      >
+                        X (Twitter) &rarr;
+                      </a>
+                    </li>
+                  )}
                 </ul>
               </div>
             </aside>

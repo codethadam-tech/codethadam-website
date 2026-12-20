@@ -53,8 +53,12 @@ export default function PrivacyPolicyPage() {
               3. Analytics &amp; Cookies
             </h2>
             <p className="mt-2">
-              [Confirm whether Google Analytics or essential cookies are enabled
-              in production and update this clause accordingly.]
+              This website uses Google Analytics 4 (GA4) to understand aggregate
+              page visits, navigation patterns, and high-level enquiry
+              conversions. Analytics events do not include your name, email
+              address, phone number, or project message contents. You can limit
+              or disable analytics cookies through your browser settings or by
+              using the Google Analytics Opt-out Browser Add-on.
             </p>
           </div>
 

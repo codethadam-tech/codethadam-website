@@ -2,11 +2,24 @@ import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const DEFAULT_TO_EMAIL = "codetadam@gmail.com";
+const DEFAULT_TO_EMAIL = "codethadam@gmail.com";
+
+function stripHeaderBreaks(value) {
+  return value.replace(/[\r\n]+/g, " ").trim();
+}
 
 export async function POST(request) {
   try {
     const body = await request.json();
+
+    // Honeypot check: silently accept if bot filled hidden field
+    if (typeof body.website === "string" && body.website.trim().length > 0) {
+      return NextResponse.json({
+        ok: true,
+        message: "Your enquiry has been received.",
+      });
+    }
+
     const name = typeof body.name === "string" ? body.name.trim() : "";
     const email = typeof body.email === "string" ? body.email.trim() : "";
     const company = typeof body.company === "string" ? body.company.trim() : "";
@@ -55,11 +68,13 @@ export async function POST(request) {
       },
     });
 
+    const safeSubject = `New Project Enquiry: ${stripHeaderBreaks(projectType)} — ${stripHeaderBreaks(name)}`;
+
     await transporter.sendMail({
       from: `"CodeThadam Website" <${smtpUser}>`,
       to: toEmail,
-      replyTo: email,
-      subject: `New Project Enquiry: ${projectType} — ${name}`,
+      replyTo: stripHeaderBreaks(email),
+      subject: safeSubject,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, ExternalLink } from "lucide-react";
 import { projects, getProjectBySlug } from "@/data/projects";
@@ -82,11 +83,23 @@ export default async function ProjectDetailPage({ params }) {
 
       <section className="border-b border-[#E4E2DC] bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
-          <ProjectPlaceholder
-            title={project.title}
-            category={project.category}
-            note={project.screenshotNote}
-          />
+          {project.image ? (
+            <div className="overflow-hidden rounded-xl border border-[#E4E2DC] bg-[#FAF9F7]">
+              <Image
+                src={project.image}
+                alt={`${project.title} application preview`}
+                width={1200}
+                height={675}
+                className="h-auto w-full object-cover"
+              />
+            </div>
+          ) : (
+            <ProjectPlaceholder
+              title={project.title}
+              category={project.category}
+              note={project.screenshotNote}
+            />
+          )}
 
           <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="rounded-xl border border-[#E4E2DC] bg-[#FAF9F7] p-7">

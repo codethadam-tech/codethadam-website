@@ -2,6 +2,7 @@ import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import MotionProvider from "@/components/shared/MotionProvider";
+import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
 import { createMetadata, getOrganizationJsonLd, siteConfig } from "@/lib/seo";
 
 export const metadata = {
@@ -34,6 +35,7 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
+        <GoogleAnalytics />
         <MotionProvider>
           <a
             href="#main-content"
