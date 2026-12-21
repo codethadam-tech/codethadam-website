@@ -40,6 +40,14 @@ function AnalyticsTracker() {
         return;
       }
 
+      if (href.startsWith("tel:")) {
+        trackEvent("contact_click", {
+          contact_channel: "phone",
+          source_path: pathname,
+        });
+        return;
+      }
+
       if (href === "/contact" || href.startsWith("/contact?")) {
         trackEvent("contact_click", {
           contact_channel: "contact_cta",

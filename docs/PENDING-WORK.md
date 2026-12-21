@@ -11,11 +11,9 @@ Use this checklist to track remaining tasks, content updates, and post-deploymen
 - [ ] Add verified articles with real publication dates to `src/data/insights.js`
 - [ ] Confirm `/insights` automatically removes `noindex` and `/sitemap.xml` includes `/insights` + `/insights/<slug>`
 
-### Social Media Profiles
-- [ ] Provide official LinkedIn company page URL (`NEXT_PUBLIC_LINKEDIN_URL`)
-- [ ] Provide official X (Twitter) handle URL (`NEXT_PUBLIC_X_URL`)
-- [ ] Confirm if any other social profiles (e.g., Instagram, Facebook) should be added to `src/lib/seo.js`, `Footer.js`, `contact/page.js`, and `Organization` JSON-LD `sameAs`
-- [ ] Set social URL environment variables in Vercel
+### Social Media Profiles & Contact Channels
+- [x] Added LinkedIn, GitHub, Instagram, Facebook, X, and YouTube URLs to `src/lib/seo.js`, `Footer.js`, `contact/page.js`, and `Organization` JSON-LD `sameAs`
+- [x] Added Call/WhatsApp (`+91 8098616038`), WhatsApp Business (`+91 7092616038`), and Telegram (`https://t.me/Codethadam`) to `src/lib/seo.js`, `Footer.js`, and `contact/page.js`
 
 ### Privacy Policy & Terms and Conditions
 - [ ] Confirm effective / last-updated date for `src/app/privacy-policy/page.js` and `src/app/terms-and-conditions/page.js`

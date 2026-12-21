@@ -3,6 +3,15 @@ import Image from "next/image";
 import { footerColumns } from "@/data/navigation";
 import { siteConfig } from "@/lib/seo";
 
+const socialLinks = [
+  { label: "LinkedIn", href: siteConfig.social.linkedin },
+  { label: "GitHub", href: siteConfig.social.github },
+  { label: "Instagram", href: siteConfig.social.instagram },
+  { label: "Facebook", href: siteConfig.social.facebook },
+  { label: "X", href: siteConfig.social.x },
+  { label: "YouTube", href: siteConfig.social.youtube },
+].filter((item) => Boolean(item.href));
+
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -32,13 +41,23 @@ export default function Footer() {
               Independent software development company crafting digital products,
               web and mobile applications, and custom software solutions.
             </p>
-            <div className="mt-6">
-              <a
-                href={`mailto:${siteConfig.email}`}
-                className="text-sm font-medium text-white underline decoration-[#E07A4F] underline-offset-4 hover:text-[#E07A4F]"
-              >
-                {siteConfig.email}
-              </a>
+            <div className="mt-6 space-y-2 text-sm">
+              <div>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="font-medium text-white underline decoration-[#E07A4F] underline-offset-4 hover:text-[#E07A4F]"
+                >
+                  {siteConfig.email}
+                </a>
+              </div>
+              <div className="text-[#CBD0DA]">
+                <a
+                  href={siteConfig.contact.phoneHref}
+                  className="hover:text-white transition-colors"
+                >
+                  {siteConfig.contact.phone}
+                </a>
+              </div>
             </div>
           </div>
 
@@ -67,37 +86,18 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-[#323743] pt-8 text-xs text-[#CBD0DA] sm:flex-row sm:items-center">
           <p>&copy; {currentYear} CodeThadam. All rights reserved.</p>
-          <div className="flex items-center gap-6">
-            {siteConfig.social.github && (
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            {socialLinks.map((item) => (
               <a
-                href={siteConfig.social.github}
+                key={item.label}
+                href={item.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white transition-colors"
               >
-                GitHub
+                {item.label}
               </a>
-            )}
-            {siteConfig.social.linkedin && (
-              <a
-                href={siteConfig.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
-              >
-                LinkedIn
-              </a>
-            )}
-            {siteConfig.social.x && (
-              <a
-                href={siteConfig.social.x}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-white transition-colors"
-              >
-                X
-              </a>
-            )}
+            ))}
           </div>
         </div>
       </div>
