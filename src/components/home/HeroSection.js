@@ -18,38 +18,36 @@ export default function HeroSection() {
       <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <Reveal>
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#F2CFC0] bg-[#FDF3EF] px-3.5 py-1.5 font-mono text-xs font-medium text-[#A64821]">
-                <span className="h-2 w-2 rounded-full bg-[#C1592E]" />
-                Building a Path Through Technology
-              </div>
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#F2CFC0] bg-[#FDF3EF] px-3.5 py-1.5 font-mono text-xs font-medium text-[#A64821]">
+              <span className="h-2 w-2 rounded-full bg-[#C1592E]" />
+              Building a Path Through Technology
+            </div>
 
-              <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[#1E2128] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
-                Turning Ideas Into Digital Experiences.
-              </h1>
+            <h1 className="mt-6 text-4xl font-extrabold tracking-tight text-[#1E2128] sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
+              Turning Ideas Into Digital Experiences.
+            </h1>
 
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#525866] sm:text-xl">
-                CodeThadam builds thoughtful digital products, scalable
-                applications and custom software solutions that help businesses
-                move forward.
-              </p>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#525866] sm:text-xl">
+              CodeThadam builds thoughtful digital products, scalable
+              applications and custom software solutions that help businesses
+              move forward.
+            </p>
 
-              <div className="mt-9 flex flex-wrap items-center gap-4">
-                <Link
-                  href="/contact"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#C1592E] px-6 py-3 text-sm font-semibold text-white shadow-xs transition-all hover:bg-[#A64821]"
-                >
-                  Start a Project
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  href="/work"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border border-[#CCC9C0] bg-white px-6 py-3 text-sm font-semibold text-[#1E2128] transition-colors hover:border-[#1E2128] hover:bg-[#F3F1ED]"
-                >
-                  Explore Our Work
-                </Link>
-              </div>
-            </Reveal>
+            <div className="mt-9 flex flex-wrap items-center gap-4">
+              <Link
+                href="/contact"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#C1592E] px-6 py-3 text-sm font-semibold text-white shadow-xs transition-all hover:bg-[#A64821]"
+              >
+                Start a Project
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/work"
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border border-[#CCC9C0] bg-white px-6 py-3 text-sm font-semibold text-[#1E2128] transition-colors hover:border-[#1E2128] hover:bg-[#F3F1ED]"
+              >
+                Explore Our Work
+              </Link>
+            </div>
           </div>
 
           <div className="lg:col-span-5">
