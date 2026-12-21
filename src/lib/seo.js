@@ -5,10 +5,25 @@ export const siteConfig = {
     "CodeThadam is an independent software development company building digital products, web applications, mobile apps, and custom software solutions.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://codethadam.vercel.app").replace(/\/$/, ""),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "codethadam@gmail.com",
+  contact: {
+    phone: "+91 8098616038",
+    phoneHref: "tel:+918098616038",
+    whatsapp: "https://wa.me/918098616038",
+    whatsappBusiness: "+91 7092616038",
+    whatsappBusinessHref: "https://wa.me/917092616038",
+    telegram: "https://t.me/Codethadam",
+  },
   social: {
-    github: process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/codethadam-tech",
-    linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || null,
-    x: process.env.NEXT_PUBLIC_X_URL || null,
+    linkedin:
+      process.env.NEXT_PUBLIC_LINKEDIN_URL ||
+      "https://www.linkedin.com/in/code-thadam-486370457/",
+    github:
+      process.env.NEXT_PUBLIC_GITHUB_URL ||
+      "https://github.com/codethadam-tech",
+    instagram: "https://www.instagram.com/codethadam/",
+    facebook: "https://www.facebook.com/profile.php?id=61597601557778",
+    x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/codethadam",
+    youtube: "https://www.youtube.com/@CodeThadam",
   },
   ogImage: "/images/og-cover.png",
 };
@@ -67,9 +82,12 @@ export function createMetadata({
 
 export function getOrganizationJsonLd() {
   const sameAs = [
-    siteConfig.social.github,
     siteConfig.social.linkedin,
+    siteConfig.social.github,
+    siteConfig.social.instagram,
+    siteConfig.social.facebook,
     siteConfig.social.x,
+    siteConfig.social.youtube,
   ].filter(Boolean);
 
   return {
@@ -81,6 +99,7 @@ export function getOrganizationJsonLd() {
     logo: `${siteConfig.url}/logos/codethadam-logo.svg`,
     description: siteConfig.description,
     email: siteConfig.email,
+    telephone: siteConfig.contact.phone,
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }

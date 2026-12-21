@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { Mail, MessageSquare, Phone, Send } from "lucide-react";
 import Breadcrumbs from "@/components/shared/Breadcrumbs";
 import ContactForm from "@/components/contact/ContactForm";
 import { createMetadata, siteConfig } from "@/lib/seo";
@@ -9,6 +9,15 @@ export const metadata = createMetadata({
     "Get in touch with CodeThadam to discuss your web application, mobile app, SaaS product, or custom software project.",
   path: "/contact",
 });
+
+const socialLinks = [
+  { label: "LinkedIn", href: siteConfig.social.linkedin },
+  { label: "GitHub", href: siteConfig.social.github },
+  { label: "Instagram", href: siteConfig.social.instagram },
+  { label: "Facebook", href: siteConfig.social.facebook },
+  { label: "X (Twitter)", href: siteConfig.social.x },
+  { label: "YouTube", href: siteConfig.social.youtube },
+].filter((item) => Boolean(item.href));
 
 export default function ContactPage() {
   return (
@@ -40,19 +49,42 @@ export default function ContactPage() {
             <aside className="space-y-6 lg:col-span-4">
               <div className="rounded-2xl border border-[#E4E2DC] bg-white p-6">
                 <h2 className="font-mono text-xs font-semibold uppercase tracking-widest text-[#A64821]">
-                  Direct Email
+                  Direct Contact
                 </h2>
-                <a
-                  href={`mailto:${siteConfig.email}`}
-                  className="mt-3 inline-flex items-center gap-2 text-base font-semibold text-[#1E2128] hover:text-[#A64821]"
-                >
-                  <Mail className="h-4 w-4 text-[#C1592E]" aria-hidden="true" />
-                  {siteConfig.email}
-                </a>
-                <p className="mt-2 text-sm text-[#525866]">
-                  Prefer email? Reach out directly with your project brief or
-                  RFP.
-                </p>
+                <div className="mt-4 space-y-3.5 text-sm">
+                  <a
+                    href={`mailto:${siteConfig.email}`}
+                    className="flex items-center gap-2.5 font-semibold text-[#1E2128] hover:text-[#A64821]"
+                  >
+                    <Mail className="h-4 w-4 shrink-0 text-[#C1592E]" aria-hidden="true" />
+                    {siteConfig.email}
+                  </a>
+                  <a
+                    href={siteConfig.contact.phoneHref}
+                    className="flex items-center gap-2.5 font-semibold text-[#1E2128] hover:text-[#A64821]"
+                  >
+                    <Phone className="h-4 w-4 shrink-0 text-[#C1592E]" aria-hidden="true" />
+                    {siteConfig.contact.phone} (Call / WhatsApp)
+                  </a>
+                  <a
+                    href={siteConfig.contact.whatsappBusinessHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2.5 font-semibold text-[#1E2128] hover:text-[#A64821]"
+                  >
+                    <MessageSquare className="h-4 w-4 shrink-0 text-[#C1592E]" aria-hidden="true" />
+                    WhatsApp Business: {siteConfig.contact.whatsappBusiness}
+                  </a>
+                  <a
+                    href={siteConfig.contact.telegram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2.5 font-semibold text-[#1E2128] hover:text-[#A64821]"
+                  >
+                    <Send className="h-4 w-4 shrink-0 text-[#C1592E]" aria-hidden="true" />
+                    Telegram: @Codethadam
+                  </a>
+                </div>
               </div>
 
               <div className="rounded-2xl border border-[#E4E2DC] bg-white p-6">
@@ -60,42 +92,18 @@ export default function ContactPage() {
                   Connect
                 </h2>
                 <ul className="mt-4 space-y-3 text-sm font-medium text-[#1E2128]">
-                  {siteConfig.social.github && (
-                    <li>
+                  {socialLinks.map((item) => (
+                    <li key={item.label}>
                       <a
-                        href={siteConfig.social.github}
+                        href={item.href}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-[#A64821]"
                       >
-                        GitHub &rarr;
+                        {item.label} &rarr;
                       </a>
                     </li>
-                  )}
-                  {siteConfig.social.linkedin && (
-                    <li>
-                      <a
-                        href={siteConfig.social.linkedin}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hover:text-[#A64821]"
-                      >
-                        LinkedIn &rarr;
-                      </a>
-                    </li>
-                  )}
-                  {siteConfig.social.x && (
-                    <li>
-                      <a
-                        href={siteConfig.social.x}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hover:text-[#A64821]"
-                      >
-                        X (Twitter) &rarr;
-                      </a>
-                    </li>
-                  )}
+                  ))}
                 </ul>
               </div>
             </aside>
