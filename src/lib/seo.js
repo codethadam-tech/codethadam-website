@@ -25,7 +25,7 @@ export const siteConfig = {
     x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/codethadam",
     youtube: "https://www.youtube.com/@CodeThadam",
   },
-  ogImage: "/images/og-cover.png",
+  ogImage: "/images/og-cover.jpg",
 };
 
 export function createMetadata({
@@ -67,6 +67,7 @@ export function createMetadata({
           url: `${siteConfig.url}${siteConfig.ogImage}`,
           width: 1200,
           height: 630,
+          type: "image/jpeg",
           alt: "CodeThadam — Building a Path Through Technology",
         },
       ],
