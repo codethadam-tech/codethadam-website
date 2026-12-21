@@ -29,11 +29,11 @@ Use this checklist to track remaining tasks, content updates, and post-deploymen
 
 ## 2. Immediate Verification & Vercel Checks
 
-- [ ] **Vercel SMTP**: Confirm `SMTP_USER` and `SMTP_PASS` (Gmail App Password) are set in Vercel Environment Variables; submit 1 test enquiry to verify delivery to `codethadam@gmail.com` and `generate_lead` in GA4 Realtime
-- [ ] **Live Routes**: Verify `https://codethadam.vercel.app/robots.txt` (`Disallow: /api/`) and `https://codethadam.vercel.app/sitemap.xml` (20 indexable URLs)
-- [ ] **Google Search Console**: Re-submit `sitemap.xml` and inspect `/`, `/services/web-development`, and `/work/hrms-attendance-management`
-- [ ] **Google Rich Results Test**: Verify `Organization`, `WebSite`, `Service`, and `BreadcrumbList` JSON-LD
-- [ ] **PageSpeed Insights & Mobile Check**: Measure Core Web Vitals (LCP, INP, CLS) and check `360px`, `390px`, `768px`, `1024px`, `1440px` viewports
+- [x] **Vercel SMTP**: Confirmed live mail delivery to `codethadam@gmail.com`
+- [x] **Live Routes**: Verified `https://codethadam.vercel.app/robots.txt` (`Disallow: /api/`) and `https://codethadam.vercel.app/sitemap.xml` (20 indexable URLs)
+- [x] **Google Search Console**: Verified ownership and submitted `sitemap.xml`
+- [x] **Google Rich Results Test**: Verified `Organisation — 1 valid item detected`
+- [x] **PageSpeed Insights**: Desktop `96 Perf / 96 A11y / 100 Best Practices / 100 SEO`; Mobile `82 Perf / 96 A11y / 100 Best Practices / 100 SEO` (0 CLS, 0 ms TBT; LCP 5.0s due to render-blocking Google Fonts CSS + hero animation)
 
 ---
 
