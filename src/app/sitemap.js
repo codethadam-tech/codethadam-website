@@ -1,20 +1,23 @@
 import { siteConfig } from "@/lib/seo";
 import { services } from "@/data/services";
 import { projects } from "@/data/projects";
+import { products } from "@/data/products";
 import { articles } from "@/data/insights";
 
 export default function sitemap() {
-  const staticRoutes = [
+  const staticPaths = [
     "",
     "/about",
     "/services",
     "/work",
-    "/products",
-    "/insights",
+    ...(products.length > 0 ? ["/products"] : []),
+    ...(articles.length > 0 ? ["/insights"] : []),
     "/contact",
     "/privacy-policy",
     "/terms-and-conditions",
-  ].map((route) => ({
+  ];
+
+  const staticRoutes = staticPaths.map((route) => ({
     url: `${siteConfig.url}${route}`,
     changeFrequency: route === "" ? "weekly" : "monthly",
     priority: route === "" ? 1.0 : 0.8,

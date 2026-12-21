@@ -10,6 +10,7 @@ export const metadata = createMetadata({
   description:
     "Explore software products owned and developed by CodeThadam, alongside our upcoming SaaS product roadmap.",
   path: "/products",
+  noIndex: products.length === 0,
 });
 
 export default function ProductsPage() {

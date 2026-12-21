@@ -15,9 +15,6 @@ export default function PrivacyPolicyPage() {
         <h1 className="text-3xl font-extrabold text-[#1E2128] sm:text-4xl">
           Privacy Policy
         </h1>
-        <p className="mt-3 font-mono text-xs text-[#717784]">
-          Last updated: [Insert Confirmed Date]
-        </p>
 
         <div className="mt-8 space-y-6 text-base leading-relaxed text-[#525866]">
           <p>
@@ -74,7 +71,7 @@ export default function PrivacyPolicyPage() {
               >
                 {siteConfig.email}
               </a>
-              . [Add registered business address upon legal confirmation.]
+              .
             </p>
           </div>
         </div>

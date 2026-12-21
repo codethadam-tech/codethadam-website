@@ -3,7 +3,12 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import MotionProvider from "@/components/shared/MotionProvider";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
-import { createMetadata, getOrganizationJsonLd, siteConfig } from "@/lib/seo";
+import {
+  createMetadata,
+  getOrganizationJsonLd,
+  getWebSiteJsonLd,
+  siteConfig,
+} from "@/lib/seo";
 
 export const metadata = {
   ...createMetadata({ path: "/" }),
@@ -15,6 +20,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   const orgJsonLd = getOrganizationJsonLd();
+  const webSiteJsonLd = getWebSiteJsonLd();
 
   return (
     <html lang="en">
@@ -34,6 +40,10 @@ export default function RootLayout({ children }) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(webSiteJsonLd) }}
         />
         <GoogleAnalytics />
         <MotionProvider>

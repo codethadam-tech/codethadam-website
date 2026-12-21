@@ -15,9 +15,6 @@ export default function TermsAndConditionsPage() {
         <h1 className="text-3xl font-extrabold text-[#1E2128] sm:text-4xl">
           Terms &amp; Conditions
         </h1>
-        <p className="mt-3 font-mono text-xs text-[#717784]">
-          Last updated: [Insert Confirmed Date]
-        </p>
 
         <div className="mt-8 space-y-6 text-base leading-relaxed text-[#525866]">
           <p>
@@ -49,11 +46,11 @@ export default function TermsAndConditionsPage() {
 
           <div>
             <h2 className="text-xl font-bold text-[#1E2128]">
-              3. Governing Law
+              3. Governing Terms
             </h2>
             <p className="mt-2">
-              [Insert confirmed jurisdiction and governing law details prior to
-              final legal publication.]
+              Any formal dispute resolution and governing jurisdiction terms are
+              specified in each signed client services agreement.
             </p>
           </div>
 

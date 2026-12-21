@@ -10,6 +10,7 @@ export const metadata = createMetadata({
   description:
     "Technical articles, software architecture notes, and product engineering insights from CodeThadam.",
   path: "/insights",
+  noIndex: articles.length === 0,
 });
 
 export default function InsightsPage() {
