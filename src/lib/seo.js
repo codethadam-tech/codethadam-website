@@ -14,15 +14,11 @@ export const siteConfig = {
     telegram: "https://t.me/Codethadam",
   },
   social: {
-    linkedin:
-      process.env.NEXT_PUBLIC_LINKEDIN_URL ||
-      "https://www.linkedin.com/company/codethadam/",
-    github:
-      process.env.NEXT_PUBLIC_GITHUB_URL ||
-      "https://github.com/codethadam-tech",
+    linkedin: "https://www.linkedin.com/company/codethadam/",
+    github: "https://github.com/codethadam-tech",
     instagram: "https://www.instagram.com/codethadam/",
     facebook: "https://www.facebook.com/profile.php?id=61597601557778",
-    x: process.env.NEXT_PUBLIC_X_URL || "https://x.com/codethadam",
+    x: "https://x.com/codethadam",
     youtube: "https://www.youtube.com/@CodeThadam",
   },
   ogImage: "/images/og-cover.jpg",
