@@ -21,8 +21,9 @@ In `src/data/projects.js`, `results` and `liveUrl` are intentionally set to `nul
 ## 3. Company & Social Accounts
 - [x] Official Email: `codethadam@gmail.com`
 - [x] GitHub Organization: `https://github.com/codethadam-tech`
-- [ ] LinkedIn Company Page URL (set `NEXT_PUBLIC_LINKEDIN_URL` in environment variables)
-- [ ] X (Twitter) Handle URL (set `NEXT_PUBLIC_X_URL` in environment variables)
+- [x] LinkedIn Company Page: `https://www.linkedin.com/company/codethadam/`
+- [x] X (Twitter): `https://x.com/codethadam`
+- [x] Instagram, Facebook, YouTube, Phone/WhatsApp (`+91 8098616038`), Business WhatsApp (`+91 7092616038`)
 
 ## 4. Legal & Production Environment
 - [ ] Confirm `[Insert Confirmed Date]`, business address, and governing law in `src/app/privacy-policy/page.js` and `src/app/terms-and-conditions/page.js`

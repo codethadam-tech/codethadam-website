@@ -16,7 +16,7 @@ export const siteConfig = {
   social: {
     linkedin:
       process.env.NEXT_PUBLIC_LINKEDIN_URL ||
-      "https://www.linkedin.com/in/code-thadam-486370457/",
+      "https://www.linkedin.com/company/codethadam/",
     github:
       process.env.NEXT_PUBLIC_GITHUB_URL ||
       "https://github.com/codethadam-tech",
