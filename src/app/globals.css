@@ -59,7 +59,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
   letter-spacing: -0.025em;
 }
@@ -69,8 +74,36 @@ h1, h2, h3, h4, h5, h6 {
   outline-offset: 2px;
 }
 
+@keyframes festive-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.festive-marquee-track {
+  animation: festive-marquee 36s linear infinite;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .festive-marquee-track:hover {
+    animation-play-state: paused;
+  }
+}
+
+@media (max-width: 640px) {
+  .festive-marquee-track {
+    animation-duration: 24s;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .festive-marquee-track {
+    animation: none !important;
   }
 }
