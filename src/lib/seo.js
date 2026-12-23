@@ -30,6 +30,8 @@ export function createMetadata({
   path = "/",
   type = "website",
   noIndex = false,
+  image = siteConfig.ogImage,
+  imageAlt = "CodeThadam — Building a Path Through Technology",
 }) {
   const canonical = `${siteConfig.url}${path === "/" ? "" : path}`;
   const fullTitle = !title
@@ -37,6 +39,7 @@ export function createMetadata({
     : title.includes(siteConfig.name)
       ? title
       : `${title} | ${siteConfig.name}`;
+  const imageUrl = image.startsWith("http") ? image : `${siteConfig.url}${image}`;
 
   return {
     title: fullTitle,
@@ -60,11 +63,10 @@ export function createMetadata({
       type,
       images: [
         {
-          url: `${siteConfig.url}${siteConfig.ogImage}`,
+          url: imageUrl,
           width: 1200,
           height: 630,
-          type: "image/jpeg",
-          alt: "CodeThadam — Building a Path Through Technology",
+          alt: imageAlt,
         },
       ],
     },
@@ -72,7 +74,7 @@ export function createMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [`${siteConfig.url}${siteConfig.ogImage}`],
+      images: [imageUrl],
     },
   };
 }
@@ -153,19 +155,41 @@ export function getBreadcrumbJsonLd(items) {
   };
 }
 
-export function getArticleJsonLd({ title, description, path, datePublished, author }) {
+export function getArticleJsonLd({
+  title,
+  description,
+  path,
+  datePublished,
+  dateModified,
+  author,
+  image,
+}) {
+  const articleUrl = `${siteConfig.url}${path}`;
+  const imageUrl = image
+    ? image.startsWith("http")
+      ? image
+      : `${siteConfig.url}${image}`
+    : `${siteConfig.url}${siteConfig.ogImage}`;
+
   return {
     "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
+    mainEntityOfPage: {
+      "@type": "WebPage",
+      "@id": articleUrl,
+    },
     headline: title,
     description,
-    url: `${siteConfig.url}${path}`,
+    url: articleUrl,
+    image: imageUrl,
     datePublished,
+    dateModified: dateModified || datePublished,
     author: author
-      ? { "@type": "Person", name: author }
+      ? { "@type": "Organization", name: author }
       : { "@type": "Organization", name: siteConfig.name },
     publisher: {
       "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
