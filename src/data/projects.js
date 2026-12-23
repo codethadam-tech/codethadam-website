@@ -84,7 +84,7 @@ export const projects = [
     slug: "crosscurrencyfx",
     title: "CrossCurrencyFX",
     category: "Financial Utility",
-    engagementType: "Independent Build",
+    engagementType: "Client Solution",
     featured: true,
     summary:
       "An independently developed multi-currency conversion and exchange-rate tracking application built for fast, accurate international rate lookups.",
