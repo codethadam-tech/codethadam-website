@@ -58,7 +58,7 @@ export default function InsightsPage() {
                             className="aspect-[1200/630] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                           />
                         </Link>
-                        <div className="absolute right-3 top-3 z-10">
+                        <div className="absolute right-3 top-3 z-50">
                           <ShareButtons
                             url={articleUrl}
                             title={article.title}
