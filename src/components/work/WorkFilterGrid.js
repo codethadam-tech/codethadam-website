@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 
 const filters = ["All", "Client Solution", "Independent Build"];
@@ -50,9 +51,23 @@ export default function WorkFilterGrid({ projects }) {
           <Link
             key={project.slug}
             href={`/work/${project.slug}`}
-            className="group flex h-full flex-col justify-between rounded-xl border border-[#E4E2DC] bg-white p-6 transition-all hover:border-[#CCC9C0] hover:shadow-sm sm:p-8"
+            className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#E4E2DC] bg-white transition-all hover:border-[#CCC9C0] hover:shadow-sm"
           >
-            <div>
+            {project.image && (
+              <div className="overflow-hidden border-b border-[#E4E2DC] bg-[#F3F1ED]">
+                <Image
+                  src={project.image}
+                  alt={project.imageAlt || `${project.title} conceptual project illustration`}
+                  width={1200}
+                  height={630}
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="aspect-[1200/630] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                />
+              </div>
+            )}
+
+            <div className="flex flex-1 flex-col justify-between p-6 sm:p-8">
+              <div>
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="font-mono text-xs uppercase tracking-wider text-[#525866]">
                   {project.category}
@@ -87,9 +102,10 @@ export default function WorkFilterGrid({ projects }) {
                   </span>
                 ))}
               </div>
-              <div className="mt-5 flex items-center gap-1.5 text-sm font-semibold text-[#1E2128] group-hover:text-[#A64821]">
-                View case study
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                <div className="mt-5 flex items-center gap-1.5 text-sm font-semibold text-[#1E2128] group-hover:text-[#A64821]">
+                  View case study
+                  <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+                </div>
               </div>
             </div>
           </Link>
