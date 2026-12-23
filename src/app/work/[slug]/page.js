@@ -84,15 +84,22 @@ export default async function ProjectDetailPage({ params }) {
       <section className="border-b border-[#E4E2DC] bg-white py-12 sm:py-16">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           {project.image ? (
-            <div className="overflow-hidden rounded-xl border border-[#E4E2DC] bg-[#FAF9F7]">
+            <figure className="overflow-hidden rounded-xl border border-[#E4E2DC] bg-[#FAF9F7]">
               <Image
                 src={project.image}
-                alt={`${project.title} application preview`}
+                alt={project.imageAlt || `${project.title} conceptual project illustration`}
                 width={1200}
-                height={675}
-                className="h-auto w-full object-cover"
+                height={630}
+                priority
+                sizes="(max-width: 1024px) 100vw, 1152px"
+                className="aspect-[1200/630] w-full object-cover"
               />
-            </div>
+              {project.screenshotNote && (
+                <figcaption className="border-t border-[#E4E2DC] bg-white px-5 py-3 font-mono text-xs text-[#717784]">
+                  {project.screenshotNote}
+                </figcaption>
+              )}
+            </figure>
           ) : (
             <ProjectPlaceholder
               title={project.title}
