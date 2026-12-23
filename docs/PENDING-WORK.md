@@ -7,9 +7,11 @@ Use this checklist to track remaining tasks, content updates, and post-deploymen
 ## 1. Work Now (Current Priority)
 
 ### Insights / Blog (`/insights`)
-- [ ] Decide initial 2–3 technical article topics and author attribution (e.g., `CodeThadam Engineering`)
-- [ ] Add verified articles with real publication dates to `src/data/insights.js`
-- [ ] Confirm `/insights` automatically removes `noindex` and `/sitemap.xml` includes `/insights` + `/insights/<slug>`
+- [x] Day 1 Published (`2026-12-23`): `7 Signs Your Business Needs a Custom Software Solution` (`/insights/7-signs-your-business-needs-a-custom-software-solution`)
+- [ ] Day 3 Draft: `Custom Software vs Ready-Made Software: Which Is Better for Your Business?`
+- [ ] Day 5 Draft: `How Software Automation Helps Small Businesses Save Time`
+- [ ] Day 7 Draft: `What Makes a Business Website Effective in 2027?`
+- [ ] Day 9 Draft: `From Idea to Product: Understanding the Software Development Process`
 
 ### Social Media Profiles & Contact Channels
 - [x] Added LinkedIn, GitHub, Instagram, Facebook, X, and YouTube URLs to `src/lib/seo.js`, `Footer.js`, `contact/page.js`, and `Organization` JSON-LD `sameAs`
