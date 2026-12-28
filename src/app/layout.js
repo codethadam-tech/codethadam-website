@@ -4,7 +4,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import MotionProvider from "@/components/shared/MotionProvider";
 import GoogleAnalytics from "@/components/analytics/GoogleAnalytics";
-import ChristmasMarquee from "@/components/christmas/ChristmasMarquee";
+// import ChristmasMarquee from "@/components/christmas/ChristmasMarquee";
 import {
   createMetadata,
   getOrganizationJsonLd,
@@ -67,8 +67,8 @@ export default function RootLayout({ children }) {
           >
             Skip to main content
           </a>
-          <div className="sticky top-0 z-40">
-            <ChristmasMarquee />
+          <div className="sticky top-0 z-60">
+            {/* <ChristmasMarquee /> */}
             <Navbar />
           </div>
           <main id="main-content" className="flex-1">
