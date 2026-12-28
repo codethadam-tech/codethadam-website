@@ -103,14 +103,14 @@ export const insightsPlan = [
   },
   {
     planDay: 3,
-    status: "draft",
+    status: "published",
     slug: "custom-software-vs-ready-made-software-which-is-better",
     title: "Custom Software vs Ready-Made Software: Which Is Better for Your Business?",
     seoTitle: "Custom Software vs Ready-Made Software for Businesses",
     metaDescription:
       "Compare custom software and ready-made SaaS tools across cost, flexibility, ownership, and scalability to choose the right fit for your business.",
     category: "Business Strategy",
-    publishedAt: null,
+    publishedAt: "2026-12-25",
     updatedAt: null,
     author: "CodeThadam",
     readTime: "6 min read",
@@ -173,14 +173,14 @@ export const insightsPlan = [
   },
   {
     planDay: 5,
-    status: "draft",
+    status: "published",
     slug: "how-software-automation-helps-small-businesses-save-time",
     title: "How Software Automation Helps Small Businesses Save Time",
     seoTitle: "How Software Automation Helps Small Businesses Save Time",
     metaDescription:
       "Discover practical ways small businesses can automate repetitive admin, approvals, backups, and reporting without over-complicating their operations.",
     category: "Automation",
-    publishedAt: null,
+    publishedAt: "2026-12-27",
     updatedAt: null,
     author: "CodeThadam",
     readTime: "5 min read",

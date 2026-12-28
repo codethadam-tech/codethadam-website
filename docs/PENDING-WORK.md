@@ -8,8 +8,8 @@ Use this checklist to track remaining tasks, content updates, and post-deploymen
 
 ### Insights / Blog (`/insights`)
 - [x] Day 1 Published (`2026-12-23`): `7 Signs Your Business Needs a Custom Software Solution` (`/insights/7-signs-your-business-needs-a-custom-software-solution`)
-- [ ] Day 3 Draft: `Custom Software vs Ready-Made Software: Which Is Better for Your Business?`
-- [ ] Day 5 Draft: `How Software Automation Helps Small Businesses Save Time`
+- [x] Day 3 Published (`2026-12-25`): `Custom Software vs Ready-Made Software: Which Is Better for Your Business?` (`/insights/custom-software-vs-ready-made-software-which-is-better`)
+- [x] Day 5 Published (`2026-12-27`): `How Software Automation Helps Small Businesses Save Time` (`/insights/how-software-automation-helps-small-businesses-save-time`)
 - [ ] Day 7 Draft: `What Makes a Business Website Effective in 2027?`
 - [ ] Day 9 Draft: `From Idea to Product: Understanding the Software Development Process`
 
