@@ -237,14 +237,14 @@ export const insightsPlan = [
   },
   {
     planDay: 7,
-    status: "draft",
+    status: "published",
     slug: "what-makes-a-business-website-effective-in-2027",
     title: "What Makes a Business Website Effective in 2027?",
     seoTitle: "What Makes a Business Website Effective in 2027?",
     metaDescription:
       "Learn what separates an effective modern business website from a generic template: clear positioning, fast mobile loading, technical SEO, and frictionless enquiry paths.",
     category: "Web Engineering",
-    publishedAt: null,
+    publishedAt: "2026-12-29",
     updatedAt: null,
     author: "CodeThadam",
     readTime: "6 min read",
