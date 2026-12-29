@@ -5,6 +5,8 @@ export const services = [
     title: "Web Development",
     shortTitle: "Web Development",
     icon: "Globe",
+    image: "/images/services/web-development.webp",
+    imageAlt: "Modern software workspace displaying responsive web application code and layouts",
     metaTitle: "Web Development Services",
     metaDescription:
       "Fast, accessible, and SEO-ready web applications engineered with Next.js, React, and modern web standards for businesses and startups.",
@@ -49,6 +51,8 @@ export const services = [
     title: "Mobile App Development",
     shortTitle: "Mobile Apps",
     icon: "Smartphone",
+    image: "/images/services/mobile-app-development.webp",
+    imageAlt: "Hands holding a smartphone displaying a clean mobile application interface",
     metaTitle: "Mobile App Development Services",
     metaDescription:
       "Cross-platform iOS and Android mobile applications designed for reliability, offline resilience, and intuitive daily workflows.",
@@ -93,6 +97,8 @@ export const services = [
     title: "Custom Software Development",
     shortTitle: "Custom Software",
     icon: "Cpu",
+    image: "/images/services/custom-software-development.webp",
+    imageAlt: "Software engineers collaborating on custom system architecture and code",
     metaTitle: "Custom Software Development",
     metaDescription:
       "Bespoke business software, internal operational platforms, and workflow automation tailored to your exact operational requirements.",
@@ -137,6 +143,8 @@ export const services = [
     title: "SaaS Development",
     shortTitle: "SaaS Development",
     icon: "Layers",
+    image: "/images/services/saas-development.webp",
+    imageAlt: "Minimalist SaaS analytics dashboard on a studio desktop monitor",
     metaTitle: "SaaS Product Development",
     metaDescription:
       "Multi-tenant SaaS engineering from MVP architecture to subscription billing, tenant isolation, and scalable cloud deployment.",
@@ -181,6 +189,8 @@ export const services = [
     title: "API & Backend Development",
     shortTitle: "API & Backend",
     icon: "Server",
+    image: "/images/services/api-development.webp",
+    imageAlt: "Backend engineering desk showing API architecture and database logs",
     metaTitle: "API & Backend Development",
     metaDescription:
       "Secure, well-documented REST and GraphQL APIs, microservices, database architecture, and third-party system integrations.",
@@ -225,6 +235,8 @@ export const services = [
     title: "UI/UX Design",
     shortTitle: "UI/UX Design",
     icon: "Compass",
+    image: "/images/services/ui-ux-design.webp",
+    imageAlt: "UI/UX designer sketching web and mobile wireframes on a tablet and sketchbook",
     metaTitle: "UI/UX Design Services",
     metaDescription:
       "Clear, user-centered interface design, wireframing, design systems, and interactive prototypes built for real engineering handoff.",

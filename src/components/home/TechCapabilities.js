@@ -25,11 +25,18 @@ export default function TechCapabilities() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <Reveal>
           <div className="max-w-2xl">
-            <p className="font-mono text-xs font-medium uppercase tracking-widest text-[#A64821]">
+            <p className="inline-flex items-center gap-2 font-mono text-xs font-medium uppercase tracking-widest text-[#A64821]">
+              <span
+                className="h-2 w-2 rounded-full bg-[#C1592E]"
+                aria-hidden="true"
+              />
               05 / Technology Capabilities
             </p>
-            <h2 className="mt-3 text-3xl font-bold text-[#1E2128] sm:text-4xl">
-              Proven tools chosen for stability and speed.
+            <h2 className="mt-3 text-3xl font-extrabold leading-[1.12] tracking-tight text-[#1E2128] sm:text-4xl">
+              Proven tools chosen{" "}
+              <span className="font-serif font-normal italic text-[#C1592E]">
+                for stability and speed.
+              </span>
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#525866] sm:text-lg">
               We select mature, widely supported technologies that keep your
@@ -41,7 +48,7 @@ export default function TechCapabilities() {
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {stackGroups.map((group, idx) => (
             <Reveal key={group.category} delay={idx * 0.05}>
-              <div className="h-full rounded-xl border border-[#E4E2DC] bg-white p-6">
+              <div className="h-full rounded-2xl border border-[#E4E2DC]/70 bg-white p-6 shadow-[0_12px_32px_-10px_rgba(30,33,40,0.08)]">
                 <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-[#A64821]">
                   {group.category}
                 </h3>

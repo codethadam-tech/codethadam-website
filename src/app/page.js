@@ -5,6 +5,8 @@ import FeaturedProjects from "@/components/home/FeaturedProjects";
 import DevelopmentApproach from "@/components/home/DevelopmentApproach";
 import TechCapabilities from "@/components/home/TechCapabilities";
 import WhyCodeThadam from "@/components/home/WhyCodeThadam";
+import Testimonial from "@/components/home/Testimonial";
+import Faq from "@/components/home/Faq";
 import CTASection from "@/components/shared/CTASection";
 import { createMetadata } from "@/lib/seo";
 
@@ -26,6 +28,8 @@ export default function HomePage() {
       <TechCapabilities />
       <WhyCodeThadam />
       <CTASection />
+      {/* <Testimonial /> */}
+      <Faq />
     </>
   );
 }

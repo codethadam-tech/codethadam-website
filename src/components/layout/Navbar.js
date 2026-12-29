@@ -15,7 +15,7 @@ export default function Navbar() {
   return (
     <>
       <header className="border-b border-[#E4E2DC] bg-white/95 backdrop-blur-md">
-        <div className="mx-auto flex h-[72px] max-w-6xl items-center justify-between px-5 sm:px-8">
+        <div className="mx-auto flex max-w-6xl py-3 items-center justify-between px-5 sm:px-8">
           <Link
             href="/"
             className="flex items-center focus-visible:rounded-md"
@@ -54,7 +54,7 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact"
-              className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-[#C1592E] px-4 py-2.5 text-sm font-semibold text-white transition-all hover:bg-[#A64821]"
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-[#C1592E] px-3 py-2 text-sm font-semibold text-white transition-all hover:bg-[#A64821]"
             >
               Start a Project
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
